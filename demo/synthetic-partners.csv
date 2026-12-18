@@ -1,0 +1,9 @@
+name,x handle,follower count,profile url
+SYNTHETIC Grid Policy Analyst,@synth_grid,48200,https://example.com/synth_grid
+"SYNTHETIC Mayor, Small Town",synth_mayor,"12,400",https://example.com/synth_mayor
+SYNTHETIC Energy Reporter,https://x.com/Synth_Reporter,310000,https://example.com/synth_reporter
+SYNTHETIC Water Researcher,synth_water,,https://example.com/synth_water
+SYNTHETIC Developer Exec,@synth_dev,95.5K,https://example.com/synth_dev
+SYNTHETIC Grid Policy Analyst (dup),@SYNTH_GRID,48900,https://example.com/synth_grid
+SYNTHETIC Row With Bad Handle,not a valid handle!!,100,https://example.com/bad
+SYNTHETIC AI Newsletter,synth_ai_news,lots,https://example.com/synth_ai_news
