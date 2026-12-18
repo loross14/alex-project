@@ -1,0 +1,11 @@
+# Real partner lists, backups and exports must never be committed to this public repo.
+private/
+*.private.csv
+*backup*.json
+*-shortlist.csv
+*-drafts.csv
+*-queue.csv
+*-queue.json
+*-distribution-plan.json
+node_modules/
+.DS_Store
